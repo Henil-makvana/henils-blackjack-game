@@ -1,0 +1,28 @@
+body{
+  background-image: url("table.png");
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  text-align: center;
+  background-size: cover;
+  color: white;
+  font-weight: bold;
+  align-items: center;
+}
+h1{
+  color: goldenrod;
+}
+#message-el{
+  font-style: italic;
+}
+button{
+  background: goldenrod;
+  color: #016f32;
+  width: 150px;
+  border: none;
+  border-radius: 3px solid none;
+  padding: 3px 5px 3px 5px;
+  font-weight: bold;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 3px;
+}
